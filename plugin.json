@@ -1,0 +1,46 @@
+{
+  "name": "Scrubz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Scrz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Scrubz",
+  "knobs": [
+    {
+      "parameter": 1,
+      "label": "Dynamics"
+    },
+    {
+      "parameter": 2,
+      "label": "Sens"
+    },
+    {
+      "parameter": 3,
+      "label": "Wet"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 4,
+      "label": "Attack"
+    },
+    {
+      "parameter": 5,
+      "label": "EQ"
+    },
+    {
+      "parameter": 6,
+      "label": "Dry"
+    }
+  ],
+  "file32": "VST/scrubz-arm32.so",
+  "file64": "VST/scrubz-arm64.so",
+  "description": "Two-stage analog-style creative compressor in the style of a two-stage compressor pedal: DYNAMICS from gentle compression through hard limiting into tube-like sag, SENSITIVITY, WET and DRY blend, ATTACK, a one-knob dynamic EQ (Shifty, Manual, Modulated), RELEASE, PHYSICS (a spring that wobbles or twitches the envelope), dynamic and manual swells on AUX, Dusty overdrive, noise gate, Motion, Spread, all nine hidden options, all 16 dip switches with ramping / bounce, two preset slots, and a sidechain that follows a DualBank SC Send bus. Plus a BENT page of circuit bends. Knobs sit on the pedal's own MIDI values.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

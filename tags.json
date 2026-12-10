@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "scrubz",
+  "kind": "effect",
+  "style": "dynamics",
+  "family": "Dynamics",
+  "tags": [
+    "compressor",
+    "limiter",
+    "sidechain",
+    "gate",
+    "dynamic-eq",
+    "overdrive",
+    "pedal-style",
+    "circuit-bent"
+  ],
+  "clap": [
+    "audio-effect",
+    "compressor",
+    "limiter",
+    "gate",
+    "stereo"
+  ],
+  "vst3": "Fx|Dynamics"
+}
