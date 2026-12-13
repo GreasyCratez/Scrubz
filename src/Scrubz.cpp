@@ -25,6 +25,7 @@
 // knob values are the pedal's 0..127 positions; docs/CC-MAP.md shows the pedal's CC numbers.
 
 #include "mpc_plugin.h"
+#include "gc_preset_report.h"   // the MPC's knobs follow a preset pick
 #include "scrub_engine.h"
 #include "scrub_params.h"
 #include "scbus.h"
@@ -348,7 +349,7 @@ private:
         i.name = "Scrubz";
         i.vendor = "GreasyCratez";
         i.uniqueId = MPC_FOURCC('S', 'c', 'r', 'z');   // == "uid" in plugin.json
-        i.version = 1000;
+        i.version = 1030;
         i.isInstrument = false;
         i.numInputs = 2;
         i.numOutputs = 2;
@@ -520,4 +521,4 @@ private:
     std::atomic<int> stage_{ kStageIdle };
 };
 
-MPC_PLUGIN_ENTRY(Scrubz)
+GC_PLUGIN_ENTRY(Scrubz)
