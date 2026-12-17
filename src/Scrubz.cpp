@@ -55,7 +55,7 @@ public:
         auto tri = [&](const char* id, const char* name, std::vector<std::string> c, int def) { addParam(choiceParam(id, name, std::move(c), def)); };
         auto dip = [&](const char* id, const char* name) { addParam(boolParam(id, name, false)); };
         // param 0: LEVEL (ours; the pedal has WET and DRY but no master, and the host nudges parameter 0 on every load)
-        knob("level", "Level", 100);         // output level, square law: 100 = unity, 127 = +4.2 dB
+        knob("level", "Level", 94);          // output level, square law: 100 = unity, 94 = -1 dB (house level match), 127 = +4.2 dB
         // the pedal face
         knob("dynamics", "Dynamics", 38);    // amount: compression (1:1 .. 10:1) -> limiting (noon) -> sag (CC 14)
         knob("sens", "Sensitivity", 52);     // the threshold: higher = more sensitive, -2 .. -46 dBFS (CC 15)

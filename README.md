@@ -16,6 +16,8 @@ pedal's own (docs/CC-MAP.md).
 
 Not affiliated with or endorsed by the makers of the original hardware.
 
+**Status:** 0.1.4 (2026-12-16): default LEVEL 100 -> 94 (-1 dB) so the default tone sits inside the house level window (was +4.1 dB on a -12 dBFS tone, the Wet default adds +8 dB). Built and tested offline; tested on an MPC Key 61 (MPC OS 3.11.0.12) on 2026-12-17.
+
 **Status:** 0.1.2 (2026-12-10): skin only: the status LEDs glow when on and stay dark when off, so a footswitch's state reads at a glance (`tools/led_glow.py`). Built and tested offline 2026-12-10 (validator 0 errors / 0 warnings, host_sim PASS, Q-Links unchanged); tested on the MPC Key 61 (MPC OS 3.10.1.12) on 2026-12-10.
 
 **Earlier status: 0.1.0, built and tested on the computer (2026-12-09).** Installed on an MPC Key 61 on 2026-12-10.
@@ -63,7 +65,7 @@ MPC Sample shows no plugin pages. The other controls keep the values of the load
 | BYPASS | On / off. The preset toggle recalls the L or R slot (SAVE L / SAVE R on the hidden half store the current settings). |
 | SAG MAX | What holding BYPASS does on the pedal: DYNAMICS all the way up while it is on. |
 | Hidden options | Gate release and threshold, swell in and out times (100 ms to 4 s), user release time, envelope balance (makes the compressor ignore bass, e.g. the kick), envelope type (Analog / Combo / Adaptive), Shifty mode (ASR or follows the envelope), spread routing (EQ / both / volume). |
-| LEVEL (ours) | Output level, 100 = unity. |
+| LEVEL (ours) | Output level, 100 = unity (default 94, -1 dB, level-matched). |
 | RAMP (ours) | Ramp / bounce speed, 20 s to 0.1 s (on the pedal SENSITIVITY doubles as this). |
 | SC BUS (ours) | With the SIDECHAIN dip on, the compressor listens to a **DualBank SC Send** bus (SC 1 to 4) instead of its own input. Put DualBank SC Send on your kick track, pick the same SC, and the program Kick Pump SC1 pumps to it. |
 | Dip switches | CONTROL: which knobs ramp / bounce / follow expression (Dynamics, Attack, EQ, Dry, Wet), Bounce, Sweep, Polarity. CUSTOMIZE: MISO, Spread, Latch, Sidechain, Noise Gate, Motion, Swell Aux, Dusty. |
@@ -144,5 +146,6 @@ was used as a reference only.
 
 ## Changes
 
+* **0.1.4** (2026-12-16): the default LEVEL is 94 (-1 dB) instead of 100, so the default tone sits inside the house level window. Skin and BENT page: the Greasy.wtf mark replaces the old crate icon in the board's legend. Tested on an MPC Key 61 (MPC OS 3.11.0.12) on 2026-12-17.
 * **0.1.3** (2026-12-12): picking a preset in the MPC's PRESET menu now moves the knobs on the screen to the preset's values. Before, the sound changed but the knobs kept showing the old settings. Sound and parameters unchanged.
 * **0.1.2** (2026-12-10): First release. Tested on the MPC Key 61 (MPC OS 3.10.1.12) on 2026-12-10.
