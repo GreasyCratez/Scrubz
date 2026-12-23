@@ -84,14 +84,23 @@ Art direction: `briefs/Scrubz-skin-brief.md`. Reference: `briefs/Scrubz-ref/phot
 | Green lines from ATTACK and EQ down to RELEASE and MODE | Same |
 | Three chrome toggles, RELEASE / MODE / PHYSICS | Chrome toggles seen from above (nut and ball), three positions |
 | Wordmark "clean": tall, very condensed lowercase, green / blue / red, overlaps print black | "scrubz" in the same manner (Archivo Black, squeezed to 40 %, 'b' ascender like the real 'l'), overlaps print near-black |
-| AUX, preset and BYPASS LEDs, preset toggle, two footswitches, maker's mark | Same layout; the crate mark and GREASYCRATEZ in place of the maker's mark |
+| AUX, preset and BYPASS LEDs, preset toggle, two footswitches, maker's mark | Same layout; the Greasy.wtf mark in place of the maker's mark |
 | Hidden options: knob functions printed only in the manual | Drawn on the right half as a dark HIDDEN OPTIONS panel, each control under the name of the knob it lives under |
 | 16 dip switches on the back | DIPS page: both red banks, OFF up / ON down, Sweep B/T and Polarity F/R as on the real pedal, a line for each |
 
 The spin (ours): soap bubbles rise off the 'z', the biggest one a record with grooves and a red label: a crate
 digger's record scrub.
 
-What still differs: the toggles are drawn as round nuts and balls rather than bat levers; the knobs have less of the
-real anodised sheen; the labels are heavier than the real thin print (kept for reading on the MPC screen); our face
+What still differs: the labels are heavier than the real thin print (kept for reading on the MPC screen); our face
 is shorter than the real enclosure (the screen is 1280 x 628), so the wordmark sits closer to the toggles. The
 wordmark was narrowed and made taller after the first review (2026-12-09) to match the real logo's proportions.
+
+### 3D face (0.2.0)
+
+PEDAL / HIDDEN is one baked picture: `tools/face3d.py` (artwork and hardware in flat page positions) goes through
+`tools/stomp3d/` (Blender) into `tools/chassis/`, which `make_skin.py` reads; a normal build needs no Blender. Glossy ivory
+enamel, turned and knurled green and blue aluminium knobs, the wordmark in three raised overprinted inks, soap bubbles with
+a rainbow film, a powder-coated graphite panel. The pinch and sag marks stand at the feet of the DYNAMICS arcs, as on the
+real pedal. The hidden panel is the densest of the family: its knobs are small (45 px) and low so that every "under ..."
+caption and range word stays whole. SAG MAX is a push key with its own lamp. Order, places and Q-Links are those of 0.1.4.
+The kit's LEDs already glow, so the old `led_glow.py` step is gone from the build.

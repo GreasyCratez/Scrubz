@@ -33,7 +33,7 @@ import subprocess
 import sys
 
 OPENMPC_URL = "https://github.com/open-mpc/mpc-vst-plugins.git"
-OPENMPC_COMMIT = "92795cde0bc959788218cce2f56530c36ba7de51"   # open-mpc/mpc-vst-plugins main, 2026-12-17
+OPENMPC_COMMIT = "3156edbf0c20f37ddeafbc1b8f7bbe2ae3191e54"   # open-mpc/mpc-vst-plugins main, 2026-12-22
 
 # Extra options for open-mpc's release.py, per catalog id (e.g. --user-data for files the plugin keeps outside its
 # folder, --requires "..." for a hardware requirement). Most plugins need none.
@@ -209,6 +209,7 @@ SHA-256:
 - [x] Catalog-conformant (`catalog_check.py --catalog` OK, above)
 - [x] No manufacturer names or logos in the skin art, screenshot or plugin name (descriptive "X-style" in summary/tags is fine)
 - [{dv}] New catalog entry: `tested.json` in the plugin repo with device and MPC OS version, to be Verified
+- [x] New or changed catalog entry: `style` from `catalog/styles.json` and 2 to 8 `tags` from `catalog/tags.json` that describe it
 - [x] Opened from a topic branch, one entry, check output and SHA-256 above, screenshot pinned to tag `{tag}`{shotnote}
 - [x] No docs needed: {verbl} one catalog entry only
 - [x] Repo stays device-generic (no IPs, serials, Akai stock skin files or Steinberg SDK)
